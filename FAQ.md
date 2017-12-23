@@ -1,0 +1,39 @@
+# Frequently Asked Questions
+
+## Application usage
+
+* Where can I find the current playlist?
+   * _Swipe up the bar at the bottom (NowPlayingView) and tip on the list icon at the top_
+
+* Where can I find saved playlists, bookmarks or settings?
+   * _Swipe from the left border of your screen. A wild navdrawer will appear ;)_
+
+* How can I add files to my library?
+   * _You can use the file browser to select the folder from which you want to start an update. The option is hidden in the menu (right top icon) of the currently shown directory._
+
+* Where is artwork being downloaded from?
+   * _As a default Odyssey tries to load album covers & artist images from [Last.fm](http://www.last.fm). Alternatively you can use [MusicBrainz](https://www.musicbrainz.org) or [FanartTV](http://www.fanart.tv)_
+
+* What is the meaning of Odyssey?
+   * _This quest should be solved by the reader alone :)_
+
+* I like this application a lot, can you create a MPD client like this?
+   * _We got you covered. Look into [M.A.L.P.](https://github.com/gateship-one/malp)_
+
+## Contributing
+* How should I post an issue?
+   * Issues should only always contain the following information:
+      * Android version
+      * Device Manufacturer and model
+      * Version of Odyssey
+      * What did you do to get to the issue
+   * Logcat snippets are always welcomed
+
+* Can I help to translate Odyssey?
+   * _Sure! We always welcome new translation contributions! Feel free to contact us about it or just open a Pull Request with a new translation_
+
+* I want to change the UI, should I just do it and open a Pull Request?
+   * _No! We like the user interface the way it is. Before changing it contact us, sometimes we get used to non-intuitive things and are willing to change things_
+
+* I want to add new features to Odyssey, should I just implement them?
+    * _Also no! Just ask us first, to ensure they are implemented the way other features are implemented and fit well in the existing source code._
