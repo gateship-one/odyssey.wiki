@@ -11,6 +11,12 @@
 * How can I add files to my library?
    * _You can use the file browser to select the folder from which you want to start an update. The option is hidden in the menu (right top icon) of the currently shown directory._
 
+* Can I exclude folders from my library?
+   * _No, the music library is scanned by the operating system. To exclude folders create a file called ".nomedia"._
+
+* I have an issue playing some media files but they are working in VLC, should I report an issue?
+   * _VLC is using an own playback module and is not depending on the android system mediaplayer framework. If you can play these files with other applications such as Google Play Music please report an issue._ 
+
 * Where is artwork being downloaded from?
    * _As a default Odyssey tries to load album covers & artist images from [Last.fm](http://www.last.fm). Alternatively you can use [MusicBrainz](https://www.musicbrainz.org) or [FanartTV](http://www.fanart.tv)_
 
