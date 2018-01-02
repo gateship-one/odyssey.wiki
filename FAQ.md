@@ -14,6 +14,9 @@
 * Can I exclude folders from my library?
    * _No, the music library is scanned by the operating system. To exclude folders create a file called ".nomedia"._
 
+* Can I jump to the artist or album that is currently playing?
+  * _You can, by clicking and holding the finger on the currently playing song in the playlist. Select the right menu item from there._
+
 * I have an issue playing some media files but they are working in VLC, should I report an issue?
    * _VLC is using an own playback module and is not depending on the android system mediaplayer framework. If you can play these files with other applications such as Google Play Music please report an issue._ 
 
