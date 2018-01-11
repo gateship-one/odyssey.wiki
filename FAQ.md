@@ -20,6 +20,9 @@
 * I have an issue playing some media files but they are working in VLC, should I report an issue?
    * _VLC is using an own playback module and is not depending on the android system mediaplayer framework. If you can play these files with other applications such as Google Play Music please report an issue._ 
 
+* Can I play .opus files with odyssey?
+   * _Yes you can but unfortunately android doesn't recognized this file ending so you will only find these files in the file browser section of odyssey._
+
 * Where is artwork being downloaded from?
    * _As a default Odyssey tries to load album covers & artist images from [Last.fm](http://www.last.fm). Alternatively you can use [MusicBrainz](https://www.musicbrainz.org) or [FanartTV](http://www.fanart.tv)_
 
