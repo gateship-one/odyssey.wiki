@@ -13,6 +13,10 @@
 * How can I add files to my library?
    * _You can use the file browser to select the folder from which you want to start an update. The option is hidden in the menu (right top icon) of the currently shown directory._
 
+* How can I play all my music files?
+   * _Navigate to the all tracks fragment (third tab) and click on the floating play button in the right bottom corner_
+
+
 * Can I exclude folders from my library?
    * _No, the music library is scanned by the operating system. To exclude folders create a file called ".nomedia"._
 
