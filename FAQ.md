@@ -51,10 +51,13 @@
    * _No! We will just close the issues without paying any attention to it._
 
 * Can I help to translate Odyssey?
-   * _Sure! We always welcome new translation contributions! Feel free to contact us about it or just open a Pull Request with a new translation_
+   * _Sure! We always welcome new translation contributions! Feel free to contact us about it or just open a Pull Request with a new translation._
 
 * I want to change the UI, should I just do it and open a Pull Request?
-   * _No! We like the user interface the way it is. Before changing it contact us, sometimes we get used to non-intuitive things and are willing to change things_
+   * _No! We like the user interface the way it is. Before changing it contact us, sometimes we get used to non-intuitive things and are willing to change things._
+
+* I want to propose a new Icon for Odyssey, should I do it and open a Pull Request?
+   * _No! The icon as it is has a special meaning for us and so we will not change it._
 
 * I want to add new features to Odyssey, should I just implement them?
     * _Also no! Just ask us first, to ensure they are implemented the way other features are implemented and fit well in the existing source code._
