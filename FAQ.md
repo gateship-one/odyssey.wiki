@@ -4,11 +4,14 @@
 
 ## Application usage
 
-* Where can I find the current playlist?
+* Where can I find the current playlist/queue?
    * _Swipe up the bar at the bottom (NowPlayingView) and tip on the list icon at the top_
 
 * Where can I find saved playlists, bookmarks or settings?
    * _Swipe from the left border of your screen. A wild navdrawer will appear ;)_
+
+* How can I create a playlist or bookmark?
+   * _The workflow is to add the songs you want to the playing queue, open the queue (see the first question) and switch the view to show all tracks in the queue. Via the menu option in the top right corner you now have the option to save the queue as a playlist. The same way applies for creating a bookmark. In odyssey a bookmark is basically a playlist but it will remember the play position in it._
 
 * How can I add files to my library?
    * _You can use the file browser to select the folder from which you want to start an update. The option is hidden in the menu (right top icon) of the currently shown directory._
